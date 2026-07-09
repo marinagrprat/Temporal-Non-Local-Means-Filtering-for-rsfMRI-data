@@ -1,11 +1,11 @@
 # Temporal-Non-Local-Means-Filtering-for-rsfMRI-data
-Implementation and evaluation of a temporal Non-Local Means (tNLM) filter for resting-state fMRI preprocessing and functional connectivity analysis.
+Implementation and evaluation of a temporal Non-Local Means (tNLM) filter for resting-state fMRI data and functional connectivity analysis.
 
 ## Overview
 
-This project focused on the implementation and evaluation of a temporal Non-Local Means (tNLM) filtering approach for resting-state functional MRI (rs-fMRI) preprocessing.
+This project focused on the implementation and evaluation of a temporal Non-Local Means (tNLM) filtering approach for resting-state functional MRI (rs-fMRI) dqata.
 
-The main objective was to investigate whether temporal denoising using a tNLM filter could improve functional connectivity analysis compared to the conventional Gaussian smoothing approach commonly used in fMRI preprocessing workflows.
+The main objective was to investigate whether temporal denoising using a tNLM filter could improve functional connectivity analysis compared to the conventional Gaussian smoothing approach commonly used in fMRI preprocessing pipelines.
 
 ## Background
 
@@ -16,8 +16,8 @@ This project explored the application of a temporal Non-Local Means filter as an
 ## Objectives
 
 - Implement a temporal Non-Local Means (tNLM) filtering approach for resting-state fMRI data.
-- Integrate the filtering method into an existing neuroimaging preprocessing workflow.
-- Compare the impact of Gaussian filtering and tNLM filtering on functional connectivity results.
+- Integrate the filtering method into an existing neuroimaging preprocessing pipeline.
+- Compare the impact of Gaussian filtering and tNLM filtering on brain functional connectivity results.
 - Evaluate differences using graph analysis metrics.
 
 ## Methodology
@@ -38,7 +38,7 @@ Functional connectivity analysis and graph-based metrics were then used to compa
 
 The evaluation showed comparable functional connectivity results between Gaussian filtering and temporal Non-Local Means filtering.
 
-Although no significant differences were observed in this dataset, the study demonstrated the feasibility of applying tNLM filtering within rs-fMRI preprocessing workflows and highlighted its potential for further investigation with larger datasets.
+Although no significant differences were observed in this dataset, the study demonstrated the feasibility of applying tNLM filtering within rs-fMRI preprocessing pipelines and highlighted its potential for further investigation with larger datasets.
 
 ## Technologies
 
@@ -46,7 +46,7 @@ Although no significant differences were observed in this dataset, the study dem
 - CONN Toolbox
 - Resting-state fMRI analysis
 - Functional connectivity analysis
-- Image processing
+- Medical Image processing
 
 ## Project Information
 
